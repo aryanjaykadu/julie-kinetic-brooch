@@ -14,6 +14,12 @@ JULIE is a wearable mechanical butterfly brooch, about 210 mm across.
 
 > **Status, honestly:** JULIE is fully designed in CAD, checked in simulation, and her firmware compiles. **She has not been printed or built yet.** Every image here is a render of the real CAD geometry, not a photograph. The first build is planned for January 2027.
 
+## Build guide
+
+**[JULIE Build Book (PDF, 29 pages)](build-book/JULIE_Build_Book.pdf)**: a LEGO-style, step-by-step picture guide drawn from the CAD model. It covers the parts list, magnet polarity, wiring and firmware, the 18 assembly steps, calibration, charging rules and troubleshooting.
+
+[![Build book: finished brooch](build-book/img/finished.png)](build-book/JULIE_Build_Book.pdf)
+
 ## How she works
 * **One motor, two mirrored wings.** A Scotch-yoke and twin connecting rods turn about 74° of servo rotation into exactly symmetric 0–35° wing motion. This was checked in the SOLIDWORKS assembly solver.
 
