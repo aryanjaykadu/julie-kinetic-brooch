@@ -49,4 +49,7 @@ Paths in the documents such as `02_SolidWorks/...` or `01_Engineering/calc/...` 
 ## Tools used
 SOLIDWORKS 2025, Blender, PrusaSlicer, Python (NumPy, trimesh), Arduino (ESP32 core).
 
-© 2026 aryanjaykadu. All rights reserved.
+## Licence
+© 2026 aryanjaykadu. Licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). The full text is in [LICENSE](LICENSE).
+
+You may print, build, remix and share JULIE for **non-commercial** purposes, if you credit the original design and link back here. Selling the design, the prints or built brooches requires permission.
